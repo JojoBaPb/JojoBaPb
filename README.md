@@ -7,6 +7,7 @@ Lusaka, Zambia · UTC+2 · Open to remote roles (contract or EOR) and relocation
 
 | Project | What it shows | Stack |
 |---|---|---|
+| [Kwacha Pay Gateway](https://github.com/JojoBaPb/kwacha-pay-gateway) | Double-entry ledger, idempotency, outbox webhooks, 204 tests, k6 load-tested (110ms p95, 0 double charges) | FastAPI, PostgreSQL, Prometheus, Docker, K8s |
 | [URL Shortener](https://github.com/JojoBaPb/url-shortener) | Async API, GDPR delete-by-secret-key, 138 pytest tests + CI, Redis caching, Alembic | FastAPI, PostgreSQL, Redis, Docker |
 | [Nexus Job Board API](https://github.com/JojoBaPb/nexus-jobboard-backend) | JWT auth with token blacklisting, role permissions, OpenAPI docs | Django REST, PostgreSQL |
 | [GraphQL CRM](https://github.com/JojoBaPb/alx-backend-graphql_crm) | GraphQL schema, Celery tasks, cron jobs | Django, GraphQL, Celery |
@@ -14,5 +15,5 @@ Lusaka, Zambia · UTC+2 · Open to remote roles (contract or EOR) and relocation
 | [UE5 Cinematic Camera](https://github.com/JojoBaPb/UE5-Cinematic-State-Machine) | FSM-driven camera, Blueprint-exposed config | C++, UE5 |
  
 ## Now
-- Upgrading my open-source backend projects with Docker, CI/CD pipelines, and automated testing suites.
+- Building production-grade backend systems in Python/FastAPI (recently shipped Kwacha Pay Gateway with k6 load testing and Kubernetes manifests).
 - Learning: Local LLM execution and C++ ROCm acceleration on AMD hardware.
