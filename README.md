@@ -9,6 +9,7 @@ Lusaka, Zambia · UTC+2 · Open to remote roles (contract or EOR) and relocation
 |---|---|---|
 | [Kwacha Pay Gateway](https://github.com/JojoBaPb/kwacha-pay-gateway) | Double-entry ledger, idempotency, outbox webhooks, 204 tests, k6 load-tested (110ms p95, 0 double charges) | FastAPI, PostgreSQL, Prometheus, Docker, K8s |
 | [Zambia Data Pipeline](https://github.com/JojoBaPb/zambia-data-pipeline) | 20,808 BoZ rows (ZMK/ZMW rebased), 19 ZamStats CPI PDFs, 38 dbt checks, 133 tests (+2 PySpark CI) | Python, DuckDB, dbt, Dagster, Streamlit, PySpark |
+| [Zambia Data Agent](https://github.com/JojoBaPb/zambia-data-agent) | 4 SQL guardrails (5/7 to 0/7 exploits), BM25 PDF citations, tracing, 30-question eval (12/30 baseline), 146 tests (Claude eval pending) | Python 3.14, DuckDB, sqlglot, Anthropic SDK, BM25, Docker |
 | [URL Shortener](https://github.com/JojoBaPb/url-shortener) | Async API, GDPR delete-by-secret-key, 138 pytest tests + CI, Redis caching, Alembic | FastAPI, PostgreSQL, Redis, Docker |
 | [Nexus Job Board API](https://github.com/JojoBaPb/nexus-jobboard-backend) | JWT auth with token blacklisting, role permissions, OpenAPI docs | Django REST, PostgreSQL |
 | [GraphQL CRM](https://github.com/JojoBaPb/alx-backend-graphql_crm) | GraphQL schema, Celery tasks, cron jobs | Django, GraphQL, Celery |
